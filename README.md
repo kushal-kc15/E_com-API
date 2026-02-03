@@ -34,7 +34,7 @@ A complete Django REST Framework API for e-commerce with JWT authentication, cus
    ```
 
 API available at: `http://127.0.0.1:8000/api/`
-Admin panel: `http://127.0.0.1:8000/admin/`
+
 
 ## Key Endpoints
 - `POST /api/users/register/` - Register
