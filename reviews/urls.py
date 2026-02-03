@@ -1,0 +1,3 @@
+from django.urls import path
+from .views import ProductReviewListView, ProductReviewCreateView, ReviewDetailView
+urlpatterns = [path('products/<int:product_id>/reviews/', ProductReviewListView.as_view(), name='product-reviews'), path('products/<int:product_id>/reviews/create/', ProductReviewCreateView.as_view(), name='product-review-create'), path('reviews/<int:pk>/', ReviewDetailView.as_view(), name='review-detail')]

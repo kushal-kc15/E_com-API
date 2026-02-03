@@ -1,0 +1,3 @@
+from django.urls import path
+from .views import WishlistView, AddToWishlistView, WishlistItemView, MoveToCartView
+urlpatterns = [path('', WishlistView.as_view(), name='wishlist'), path('add/', AddToWishlistView.as_view(), name='wishlist-add'), path('item/<int:pk>/', WishlistItemView.as_view(), name='wishlist-item'), path('item/<int:pk>/move-to-cart/', MoveToCartView.as_view(), name='wishlist-move-to-cart')]
